@@ -2,10 +2,10 @@
   "schema": 1,
   "sources": [
     {
-      "bytes": 611965,
-      "cidr_count": 37201,
+      "bytes": 599618,
+      "cidr_count": 36494,
       "file": "direct.txt",
-      "sha256": "ede1316af7ff1e7416c5ba397a8f2f1bd9d0a02f7294e265ee5b24eecf32abc2",
+      "sha256": "11084412559e2e69ff7575877fa5435889b5b877869574b1a7b3883e97b46157",
       "url": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/refs/heads/release/text/direct.txt"
     },
     {
@@ -16,10 +16,10 @@
       "url": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/refs/heads/release/text/private.txt"
     },
     {
-      "bytes": 4946,
-      "cidr_count": 346,
+      "bytes": 6297,
+      "cidr_count": 441,
       "file": "IP-whitelist.txt",
-      "sha256": "942c7744f814a03bc64f4d8080f4daabcd604c6d75445e00437a6e21a61c9f23",
+      "sha256": "0999d49d844e453345211b13534c50f5a21e3eca6d361b173d5e95592d20404f",
       "url": "https://raw.githubusercontent.com/kirilllavrov/whitelists/refs/heads/main/release/IP-whitelist-common.txt"
     }
   ]
