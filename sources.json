@@ -2,10 +2,10 @@
   "schema": 1,
   "sources": [
     {
-      "bytes": 604600,
-      "cidr_count": 36790,
+      "bytes": 604168,
+      "cidr_count": 36765,
       "file": "direct.txt",
-      "sha256": "bdac319d16259b1d4190332f921fe89ddd062071007456724c0f8f4297efd719",
+      "sha256": "cff64070f0934498acff37a636f38b4d73810c5b565bb1dc4c10feb53c5ccff1",
       "url": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/refs/heads/release/text/direct.txt"
     },
     {
